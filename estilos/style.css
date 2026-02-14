@@ -1,0 +1,154 @@
+    @charset "UTF-8";
+
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    body{
+        height: 96vh; 
+        background-color: #f5f5f5;
+        font-family: Arial, sans-serif;
+       
+    }
+    div#container{
+        margin-bottom: 20px;
+    }
+    main{ 
+        display: grid;
+        grid-template-columns: 20px auto 80px 20px;
+        gap: 10px;
+        margin: 20px 0px 20px 0px;
+        border-right: 1px solid #d81b60;
+        
+    }
+    section#agendamento h1{
+        text-align: center;
+
+    }
+    section#agendamento{
+        grid-column: 2 / 3;
+        background-color: white; 
+        height: 400px;
+        border-radius: 10px;
+    }
+    form#formulario{
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+    }
+    input{
+        height: 30px;
+        margin-bottom: 20px;
+        
+    }
+    #botao{
+        height: 30px;
+        background-color: #d81b60;
+        color: white;
+    }
+    aside#add{
+        grid-column: 3 / 4;
+        height: 200px;
+    }
+    aside button#botao{
+        background-color: #d81b60;;
+        color: white;
+        border-color: #d81b60;;
+        border-radius: 5px;
+    }
+    aside#add a{
+        color: grey;
+        text-decoration: none;
+    }
+    aside#add .material-symbols-outlined {
+       font-size: 18px;
+    }
+    aside#add a p{
+        display: flex;
+        align-items: center;
+        gap: 3px;
+        font-size: 13px;
+        transition: transform 0.5s ease, background-color 0.5s ease ;
+    }
+    aside#add a p:hover{
+        transform: scale(1.1);
+        background-color: #d81b60;
+        color: white;
+        border-radius: 3px;
+    }
+    #caixa{
+        text-align: center;
+        margin: 35.4px 0px 35.4px 0px;
+    }
+    div#tabela-container{
+        overflow: scroll;
+    }
+    #historico-cliente {
+        width: 100%;
+        box-sizing: border-box;
+        overflow: auto;
+        min-height: 100vh;
+        background-color: #f5f5f5;
+        padding: 20px;
+        position: absolute; /* Ele sobrepõe o resto */
+        top: 0;
+        left: 0;
+        z-index: 10;
+    }
+
+    #btnVoltar {
+        background-color: #d81b60;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-bottom: 20px;
+    }
+    section#historico-cliente table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: center;
+        margin: auto;
+        background-color: white;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    caption{
+        font-size: 1.4em;
+        font-weight: 700;
+    }
+    th{
+        background-color: gray;
+        border: 1px solid black;
+        padding: 5px;
+    }
+    tbody td{
+        border-bottom: 1px solid black;
+        font-family: 'Courier New', Courier, monospace;
+        padding: 5px;
+        background-color: lightgray;
+        color: black;
+    }
+    tbody > tr:nth-child(odd) td{
+        background-color: white;
+    }
+    footer{
+        background-color: #d81b60;
+        color: white;
+        height: 34px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    @media (min-width: 768px) {
+        #container{
+            width: 768px;
+            margin: auto;
+        }
+        footer{
+            width: 100vw;
+        }
+    }

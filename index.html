@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <title>Cabelereiro</title>
+</head>
+<body>
+    <div id="container">
+        <main>
+            <section id="agendamento">
+                <h1>Salão de Cabeleireira</h1>
+                <form action="" method="post" autocomplete="on" id="formulario">
+                    <label for="inome">Cliente</label>
+                    <input type="text" name="nome" id="inome" required placeholder="Digite o nome do cliente" >
+        
+                    <label for="servico">Serviço</label>
+                    <input type="text" name="serv" id="iservico" required placeholder="Digite o tipo de serviço">
+        
+                    <label for="ivalor">Valor</label>
+                    <input type="number" name="valor" id="ivalor" required placeholder="0,00" step="0.01">
+        
+                    <label for="dia">Data</label>
+                    <input type="date" name="dia" id="idia">
+
+                    <label for="ihorario">Horas</label>
+                    <input type="time" name="horario" id="ihorario">
+
+                    <input type="submit" value="Finalizar" id="botao">
+                </form>
+        
+            </section>
+            <aside id="add">
+               <a href="#historico-cliente" id="histo">
+                   <p>
+                     <span class="material-symbols-outlined">
+                        history
+                     </span>
+                     Histórico
+                   </p>
+               </a>
+            </aside>
+        </main>
+        <section id="caixa">
+            <h2>Situação do cadastro</h2>
+            <p id="situacao">Aguarde...</p>
+            <p id= info></p>
+            <h2>Total do dia:</h2>
+            <p id="totaldia">R$ 0,00</p>
+        </section>
+        <section id="historico-cliente"style="display: none;"> <button id="btnVoltar">← Voltar para o Início</button>
+            <div id="tabela-container">
+                <table id="tabela">
+                    <thead>
+                        <caption>- Histórico de Clientes do Salão -</caption>
+                
+                        <tr>
+                            <th scope="col">Clientes</th>
+                            <th scope="col">Serviços</th>
+                            <th scope="col">Valores</th>
+                            <th scope="col">Datas</th>
+                            <th scope="col">Horarios</th>
+                        </tr>
+                    </thead>
+                    <tbody id="corpo-tabela">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+    <footer>
+        <p>&copy; 2026, Salão de cabeleira</p>
+    </footer>
+   <script src="scripts/scripts.js"></script>
+</body>
+</html>
+ 
